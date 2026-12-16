@@ -1,0 +1,1 @@
+const e="agents-return-path";function n(t,s){try{sessionStorage.setItem(e,`${t}${s}`)}catch{}}function r(){try{const t=sessionStorage.getItem(e);if(t&&t.startsWith("/agents"))return t}catch{}return"/agents"}export{r as a,n as r};
